@@ -1,0 +1,10 @@
+# Python 3.12 is required (see README.md).
+# scikit-learn is pinned exactly: the bundled .joblib models were saved with
+# this version and may not load correctly with a different one.
+scikit-learn==1.8.0
+joblib==1.5.0
+numpy==2.4.4
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.1
+pillow==11.2.1
